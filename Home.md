@@ -115,3 +115,5 @@ min.count   max.count   maf     conseq    col         idx     type    report
 ```
 
 Also see the example file (config.txt) for more information.
+
+[configuration file](https://github.com/cgrace1978/manhplot/wiki/Configuration-file)
