@@ -1,5 +1,7 @@
 # Configuration file
 
+Manhattan++ splits GWAS summary statistics into bins containing variants, which fall within variant positions and variant -log10 p-values e.g. A bin which falls within positions chr1:1000000 and chr:12000000 and -log10 p-values 5 and 6. These bins are then visualized on a (manhattan) heatmap by category which is determined by the use of a configuration file.
+
 The configuration controls the types of bins which are available in the heatmap and reported in the legend.
 
 Each bin has the following characteristics:
