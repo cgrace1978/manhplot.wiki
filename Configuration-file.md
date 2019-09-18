@@ -14,3 +14,5 @@ Each bin has the following characteristics:
 7. Does the bin report variants with the consequence variable set to 1?
 
 ![zoom](https://github.com/cgrace1978/manhplot/blob/master/images/zoom.png)
+
+![cells](https://github.com/cgrace1978/manhplot/blob/master/images/cells.png)
