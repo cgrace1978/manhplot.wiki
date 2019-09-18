@@ -12,3 +12,5 @@ Each bin has the following characteristics:
 5. A flag to determine whether the bins should be labelled on the heatmap (with bubble)
 6. Does the bin report variants with MAF less than a certain threshold?
 7. Does the bin report variants with the consequence variable set to 1?
+
+![zoom](https://github.com/cgrace1978/manhplot/blob/master/images/zoom.png)
