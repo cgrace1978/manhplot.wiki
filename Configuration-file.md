@@ -2,6 +2,8 @@ The Manhattan++ plot displays a heatmap that comprises cells which correspond to
 
 For example a cell which is defined as the variants with chr:bp between chr10:1,000,000 and chr10:2,000,000 and -log10 -pvalue between 8 (1E-8) and 7 (1E-7). The configuration file determines how this cell is reported (for example the count of variants and the MAF of these variants)
 
+![zoom](https://github.com/cgrace1978/manhplot/blob/master/images/zoom.png)
+
 The configuration controls the types of bins which are available in the heatmap and reported in the legend.
 
 Each bin has the following characteristics:
@@ -12,7 +14,5 @@ Each bin has the following characteristics:
 5. A flag to determine whether the bins should be labelled on the heatmap (with bubble)
 6. Does the bin report variants with MAF less than a certain threshold?
 7. Does the bin report variants with the consequence variable set to 1?
-
-![zoom](https://github.com/cgrace1978/manhplot/blob/master/images/zoom.png)
 
 ![cells](https://github.com/cgrace1978/manhplot/blob/master/images/cells.png)
