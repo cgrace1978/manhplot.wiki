@@ -3,4 +3,4 @@
 
 ![labels](https://github.com/cgrace1978/manhplot/blob/master/default-plot.pdf)
 
-[Project Presentation](https://github.com/cgrace1978/manhplot/blob/master/default-plot.pdf "Project Presentation PDF")
+![Project Presentation](https://github.com/cgrace1978/manhplot/blob/master/default-plot.pdf "Project Presentation PDF")
