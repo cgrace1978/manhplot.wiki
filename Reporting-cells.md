@@ -1,6 +1,7 @@
 ### Types of reporting
-1. Using configuration file, [report flag](#Report)
-2. Reporting lead variants ([gene name](#Genes)/[rsids](#RSIDs))
+1. Configuration file, [report flag](#Report)
+2. Reporting lead variants [gene name](#Genes)
+3. Reporting lead variants [rsids](#RSIDs)
 
 <h1>test header</h1>
 
