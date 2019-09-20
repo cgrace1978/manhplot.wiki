@@ -16,3 +16,36 @@ Each bin has the following characteristics:
 7. Does the bin report variants with the consequence variable set to 1?
 
 ![cells](https://github.com/cgrace1978/manhplot/blob/master/images/cells.png)
+
+### [Configuration file](https://github.com/cgrace1978/manhplot/wiki/Configuration)
+
+To define the legend and type of heatmap cells.
+
+1. **min.count** - Lower bounds of number of variants in this cell
+2. **max.count** - Upper bounds of number of variants in this cell.
+3. **maf** - Should variants with minor allele frequencies below the threshold be detected by this cell?
+4. **conseq** - Should any HIGH consequence variant be detected?
+5. **col** - The colour of the heatmap cells
+6. **idx** - Index for labeling on the heatmap
+7. **type** - The type of cell: val or oddchr / evenchr
+8. **report** - Should these cells be reported on the heatmap with bubble label?
+
+The variable *configfile* should be modfied to point to this file (with the file structure of the operating system used)
+```
+#### CONFIG file for use with MANH++ - Do not modify the first 10 lines							
+## min.count: The lower cell count threshold to accept this config							
+## max.count: The upper cell count threshold to accept this config							
+## maf: Is MAF detection active for this config - is there any variants within a cell with MAF < threshold?	
+## conseq: Is HIGH impact consequence active? Are there any variants with HIGH impact consequence in the cell?		
+## col: The colour which cells for this config							
+## idx: the index to use for this cell in the heatmap - MUST BE CONSECUTIVE FROM START TO END - STARTING AT 1
+## type: val - an config entry, oddchr - the odd chromosome, evenchr - the even chromosome"		
+## report: Are these annotations labeled on the heatmap							
+#####		
+min.count   max.count   maf     conseq    col         idx     type    report
+1           2           FALSE   FALSE     black       1       val     FALSE
+1           2           FALSE   TRUE      light pink  2       val     TRUE
+1           2           TRUE    FALSE     green       3       val     FALSE
+```
+
+Also see the example file (config.txt) for more information.
