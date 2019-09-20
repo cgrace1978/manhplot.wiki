@@ -17,7 +17,7 @@ Each bin has the following characteristics:
 
 ![cells](https://github.com/cgrace1978/manhplot/blob/master/images/cells.png)
 
-### [Configuration file](https://github.com/cgrace1978/manhplot/wiki/Configuration)
+### Configuration file
 
 To define the legend and type of heatmap cells.
 
