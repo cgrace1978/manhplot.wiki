@@ -5,12 +5,12 @@
 
 ### Report
 ![report labels](https://github.com/cgrace1978/manhplot/blob/master/images/reportbub.png)
+[report labels pdf](https://www.well.ox.ac.uk/~cgrace/manhplot/reportbub.pdf "Project Presentation PDF")
 
 ### Genes
 ![genes labels](https://github.com/cgrace1978/manhplot/blob/master/images/genesbub.png)
+[genes labels pdf](https://www.well.ox.ac.uk/~cgrace/manhplot/genesbub.pdf "Project Presentation PDF")
 
 ### RSIDs
 ![rsid labels](https://github.com/cgrace1978/manhplot/blob/master/images/rsidbub.png)
-
-** link to pdf:
-[Project Presentation](https://www.well.ox.ac.uk/~cgrace/manhplot/reportbub.pdf "Project Presentation PDF")
+[rsid labels pdf](https://www.well.ox.ac.uk/~cgrace/manhplot/rsidbub.pdf "Project Presentation PDF")
