@@ -6,6 +6,7 @@
 <h1>test header</h1>
 
 ### Report
+Labels cells with config file, reporting field set to TRUE
 ![report labels](https://github.com/cgrace1978/manhplot/blob/master/images/reportbub.png)
 [Link to PDF file](https://www.well.ox.ac.uk/~cgrace/manhplot/reportbub.pdf "Project Presentation PDF")
 
