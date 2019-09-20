@@ -1,3 +1,4 @@
+Mahattan++ provides different ways in which individual cells can be labelled with information.
 ### Types of reporting
 1. Configuration file, [report flag](#Report)
 2. Reporting lead variants [gene name](#Genes)
