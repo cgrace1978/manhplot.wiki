@@ -83,7 +83,7 @@ rs9970807   PPAP2B      1       56965664    0.915097  1.13    5E-14     FALSE
 rs7528419   SORT1       1       109817192   0.78582   1.12    1.97E-23  FALSE
 ```
 
-### [Configuration file](https://github.com/cgrace1978/manhplot/wiki/Configuration-file)
+### [Configuration file](https://github.com/cgrace1978/manhplot/wiki/Configuration)
 
 To define the legend and type of heatmap cells.
 
