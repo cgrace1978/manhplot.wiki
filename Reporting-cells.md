@@ -13,4 +13,4 @@
 ![rsid labels](https://github.com/cgrace1978/manhplot/blob/master/images/rsidbub.png)
 
 ** link to pdf:
-[Project Presentation](https://www.well.ox.ac.uk/~cgrace/default-plot.pdf "Project Presentation PDF")
+[Project Presentation](https://www.well.ox.ac.uk/~cgrace/manhplot/reportbub.pdf "Project Presentation PDF")
