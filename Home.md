@@ -54,7 +54,6 @@ chr pos     pvalue      maf       conseq
 ## Use the MAF argument to specify the threshold to report MAF variants, set to zero to not report at all
 manhplot(infile = infile,outfile = "test", configfile = configfile, snpfile = snpfile, MAF=0)
 ```
-
 **HINT:** The software displays annotation data when a consequence is 1. If you don't want to use this display function, give all SNPs a consequence of 0
 
 **HINT:** You can use different column names for the GWAS files by using the command line arguments:
