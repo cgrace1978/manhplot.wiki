@@ -14,6 +14,8 @@ Labels known reported peak SNPs with the corresponding gene name, enabled with _
 ![genes labels](https://github.com/cgrace1978/manhplot/blob/master/images/genesbub.png)
 [Link to PDF file](https://www.well.ox.ac.uk/~cgrace/manhplot/genesbub.pdf "Project Presentation PDF")
 
+<a href="https://www.well.ox.ac.uk/~cgrace/manhplot/genesbub.pdf" target="_blank">Link to PDF file</a>
+
 [Back to top](#TOP)
 ### RSIDs
 Labels known reported peak SNPs with the corresponding rsID, enabled with _**showgenes**_ flag set to TRUE and _**showrsids**_ set to TRUE
