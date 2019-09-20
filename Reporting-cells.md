@@ -3,8 +3,6 @@
 2. Reporting lead variants [gene name](#Genes)
 3. Reporting lead variants [rsids](#RSIDs)
 
-<h1>test header</h1>
-
 ### Report
 Labels cells with config file, **report** field set to TRUE, enabled by default - (**_showgenes_** = FALSE)
 ![report labels](https://github.com/cgrace1978/manhplot/blob/master/images/reportbub.png)
