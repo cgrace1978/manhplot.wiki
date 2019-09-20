@@ -3,12 +3,13 @@
 
 <h1>test header</h1>
 
-![labels](https://github.com/cgrace1978/manhplot/blob/master/images/labels.png)
+![report labels](https://github.com/cgrace1978/manhplot/blob/master/images/reportbub.png)
 
-![Project Presentation](https://www.well.ox.ac.uk/~cgrace/default-plot.pdf "Project Presentation PDF")
+![genes labels](https://github.com/cgrace1978/manhplot/blob/master/images/genesbub.png)
 
-<object data="https://www.well.ox.ac.uk/~cgrace/default-plot.pdf" type="application/pdf" width="700px" height="700px">
-    <embed src="https://www.well.ox.ac.uk/~cgrace/default-plot.pdf">
-        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://www.well.ox.ac.uk/~cgrace/default-plot.pdf">Download PDF</a>.</p>
-    </embed>
-</object>
+![rsid labels](https://github.com/cgrace1978/manhplot/blob/master/images/rsidbub.png)
+
+<kbd><img src="https://github.com/cgrace1978/manhplot/blob/master/images/rsidbub.png" alt="rsid labels"/></kbd>
+
+** link to pdf:
+[Project Presentation](https://www.well.ox.ac.uk/~cgrace/default-plot.pdf "Project Presentation PDF")
