@@ -15,7 +15,11 @@ Each bin has the following characteristics:
 6. Does the bin report variants with MAF less than a certain threshold?
 7. Does the bin report variants with the consequence variable set to 1?
 
-For example in the figure below index number 5 reports cells which have between 2 and 400 variants, with no MAF below the threshold and with no variants which have the consequence flag. Index number 6 has between 2 and 400 variants, but with at least one variant with the consequence flag and with no MAFs less than the threshold. Index number 7 has between 2 and 400 variants, with at least one variant which is less than the MAF threshold and no variants with the consequence flag. Index 8 has between 2 and 400 variants, with at least one variant with the consequence flag and at least on variant which has a MAF less than the threshold.
+For example in the figure below:
+* Index number 5 reports cells which have between 2 and 400 variants, with no MAF below the threshold and with no variants which have the consequence flag. 
+* Index number 6 has between 2 and 400 variants, but with at least one variant with the consequence flag and with no MAFs less than the threshold. 
+* Index number 7 has between 2 and 400 variants, with at least one variant which is less than the MAF threshold and no variants with the consequence flag. 
+* Index 8 has between 2 and 400 variants, with at least one variant with the consequence flag and at least on variant which has a MAF less than the threshold.
 
 ![cells](https://github.com/cgrace1978/manhplot/blob/master/images/cells.png)
 
