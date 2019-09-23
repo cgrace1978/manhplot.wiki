@@ -49,9 +49,9 @@ The variable *configfile* should be modfied to point to this file (with the file
 ## report: Are these annotations labeled on the heatmap							
 #####		
 min.count   max.count   maf     conseq    col         idx     type    report
-1           2           FALSE   FALSE     black       1       val     FALSE
-1           2           FALSE   TRUE      light pink  2       val     TRUE
-1           2           TRUE    FALSE     green       3       val     FALSE
+1           1           FALSE   FALSE     black       1       val     FALSE
+1           1           FALSE   TRUE      light pink  2       val     TRUE
+1           1           TRUE    FALSE     green       3       val     FALSE
 ```
 
 Also see the example file (config.txt) for more information.
