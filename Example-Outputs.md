@@ -8,7 +8,7 @@ Mahattan++ provides different ways in which individual cells can be labelled wit
 Labels cells with config file, **report** field set to TRUE, enabled by default - (**_showgenes_** = FALSE)
 ```
 manhplusplot(infile = infile,outfile = "test", configfile = configfile, snpfile = snpfile, 
-showgenes = FALSE, showrsids = FALSE)
+             showgenes = FALSE, showrsids = FALSE)
 ```
 ![report labels](https://github.com/cgrace1978/manhplot/blob/master/images/reportbub.png)
 [Link to PDF file](https://www.well.ox.ac.uk/~cgrace/manhplot/reportbub.pdf "Project Presentation PDF")
@@ -18,7 +18,7 @@ showgenes = FALSE, showrsids = FALSE)
 Labels known reported peak SNPs with the corresponding gene name, enabled with _**showgenes**_ flag set to TRUE and **_showrsids_** set to FALSE
 ```
 manhplusplot(infile = infile,outfile = "test", configfile = configfile, snpfile = snpfile, 
-showgenes = TRUE, showrsids = FALSE)
+             showgenes = TRUE, showrsids = FALSE)
 ```
 ![genes labels](https://github.com/cgrace1978/manhplot/blob/master/images/genesbub.png)
 [Link to PDF file](https://www.well.ox.ac.uk/~cgrace/manhplot/genesbub.pdf "Project Presentation PDF")
@@ -28,7 +28,7 @@ showgenes = TRUE, showrsids = FALSE)
 Labels known reported peak SNPs with the corresponding rsID, enabled with _**showgenes**_ flag set to TRUE and _**showrsids**_ set to TRUE
 ```
 manhplusplot(infile = infile,outfile = "test", configfile = configfile, snpfile = snpfile, 
-showgenes = TRUE, showrsids = TRUE)
+             showgenes = TRUE, showrsids = TRUE)
 ```
 ![rsid labels](https://github.com/cgrace1978/manhplot/blob/master/images/rsidbub.png)
 [Link to PDF file](https://www.well.ox.ac.uk/~cgrace/manhplot/rsidbub.pdf "Project Presentation PDF")
