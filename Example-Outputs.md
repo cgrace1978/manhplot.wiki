@@ -7,8 +7,8 @@ Mahattan++ provides different ways in which individual cells can be labelled wit
 ### Report
 Labels cells with config file, **report** field set to TRUE, enabled by default - (**_showgenes_** = FALSE)
 ```
-manhplusplot(infile = infile,outfile = "test", configfile = configfile, snpfile = snpfile, 
-             showgenes = FALSE, showrsids = FALSE)
+manhplusplot(infile = infile,outfile = "test", configfile = configfile, 
+snpfile = snpfile, showgenes = FALSE, showrsids = FALSE)
 ```
 ![report labels](https://github.com/cgrace1978/manhplot/blob/master/images/reportbub.png)
 [Link to PDF file](https://www.well.ox.ac.uk/~cgrace/manhplot/reportbub.pdf "Project Presentation PDF")
