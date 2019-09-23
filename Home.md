@@ -1,5 +1,3 @@
-# WIKI IS UNDER CONSTRUCTION
-
 # MANHATTAN++
 
 MANHATTAN++ is software to generate a transposed manhattan heatmap, implemented in R.
