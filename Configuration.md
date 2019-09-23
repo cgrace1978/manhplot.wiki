@@ -1,6 +1,6 @@
 The Manhattan++ plot displays a heatmap that comprises cells which correspond to a chr:bp interval and a -log10 p-value interval. The heatmap displays the characteristics of these cells and the way this is achieved is specified in the configuration file.
 
-For example below a cell which is defined as the variants with chr:bp between chr1:3,000,000 and chr1:6,000,000 (3Mb) and -log10 -pvalue between 15.875 (1.33E-16) and 16 (1.00E-16) (0.125). The configuration file determines how this cell is reported (for example the count of variants and the MAF of these variants)
+For example below a cell which is defined as the variants with chr:bp between chr1:9,000,000 and chr1:12,000,000 (3Mb) and -log10 -pvalue between 15.875 (1.33E-16) and 16 (1.00E-16) (0.125). The configuration file determines how this cell is reported (for example the count of variants and the MAF of these variants)
 
 ![zoom](https://github.com/cgrace1978/manhplot/blob/master/images/zoom.png)
 
@@ -14,6 +14,8 @@ Each bin has the following characteristics:
 5. A flag to determine whether the bins should be labelled on the heatmap (with bubble)
 6. Does the bin report variants with MAF less than a certain threshold?
 7. Does the bin report variants with the consequence variable set to 1?
+
+For example in the figure below index number 5 reports cells which have between 2 and 400 variants, with no MAF below the threshold and with no variants which have the consequence flag. Index number 6 has between 2 and 400 variants, but with at least one variant with the consequence flag and with no MAFs less than the threshold. Index number 7 has between 2 and 400 variants, with at least one variant which is less than the MAF threshold and no variants with the consequence flag. Index 8 has between 2 and 400 variants, with at least one variant with the consequence flag and at least on variant which has a MAF less than the threshold.
 
 ![cells](https://github.com/cgrace1978/manhplot/blob/master/images/cells.png)
 
