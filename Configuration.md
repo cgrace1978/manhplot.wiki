@@ -1,6 +1,6 @@
 The Manhattan++ plot displays a heatmap that comprises cells which correspond to a chr:bp interval and a -log10 p-value interval. The heatmap displays the characteristics of these cells and the way this is achieved is specified in the configuration file.
 
-For example a cell which is defined as the variants with chr:bp between chr10:1,000,000 and chr10:2,000,000 and -log10 -pvalue between 8 (1E-8) and 7 (1E-7). The configuration file determines how this cell is reported (for example the count of variants and the MAF of these variants)
+For example below a cell which is defined as the variants with chr:bp between chr1:3,000,000 and chr1:6,000,000 (3Mb) and -log10 -pvalue between 15.875 (1.33E-16) and 16 (1.00E-16) (0.125). The configuration file determines how this cell is reported (for example the count of variants and the MAF of these variants)
 
 ![zoom](https://github.com/cgrace1978/manhplot/blob/master/images/zoom.png)
 
