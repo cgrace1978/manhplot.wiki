@@ -15,7 +15,7 @@ manhplusplot(infile = infile,outfile = "test", configfile = configfile,
 
 [Back to top](#TOP)
 ### Genes
-Labels known reported peak SNPs (novel set to FALSE) from the snplist file with the corresponding gene name, enabled with _**showgenes**_ flag set to TRUE
+Labels known reported peak SNPs (novel set to FALSE) from the snplist file with the corresponding gene name, enabled with _**showgenes**_ flag set to TRUE. This overrides reporting of individual cells specified in the config file.
 ```
 manhplusplot(infile = infile,outfile = "test", configfile = configfile, 
              snpfile = snpfile, showgenes = TRUE)
@@ -25,7 +25,7 @@ manhplusplot(infile = infile,outfile = "test", configfile = configfile,
 
 [Back to top](#TOP)
 ### RSIDs
-Labels known reported peak SNPs (novel set to FALSE) from the snplist file with the corresponding rsID, enabled with _**showgenes**_ flag set to TRUE and _**showrsids**_ set to TRUE
+Labels known reported peak SNPs (novel set to FALSE) from the snplist file with the corresponding rsID, enabled with _**showgenes**_ flag set to TRUE and _**showrsids**_ set to TRUE. This overrides reporting of individual cells specified in the config file.
 ```
 manhplusplot(infile = infile,outfile = "test", configfile = configfile, 
              snpfile = snpfile, showgenes = TRUE, showrsids = TRUE)
