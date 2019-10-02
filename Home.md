@@ -62,7 +62,7 @@ manhplot(infile = infile,outfile = "test", configfile = configfile, snpfile = sn
          conseqname = "conseq")
 ```
 
-### Loci information (variants)
+### Loci information (snpfile)
 
 Variants of interest to annotate the plot with. 
 
