@@ -5,7 +5,7 @@ Manhattan++ provides different ways in which individual cells can be labelled wi
 3. Reporting known lead variants [rsids](#RSIDs)
 
 ### Default
-Labels cells with config file, **report** field set to TRUE, enabled by default
+Labels cells with configuration file, **report** field set to TRUE, enabled by default
 ```
 manhplusplot(infile = infile,outfile = "test", configfile = configfile, 
              snpfile = snpfile)
