@@ -83,7 +83,7 @@ rs11206510  PCSK9       1       55496039    0.847627  1.08    2.34E-08  FALSE
 rs9970807   PPAP2B      1       56965664    0.915097  1.13    5E-14     FALSE
 rs7528419   SORT1       1       109817192   0.78582   1.12    1.97E-23  FALSE
 ```
-
+There is also a [perl script](https://github.com/cgrace1978/manhplot/blob/master/perl/gen_snpfile.pl) which can be used to generate a template for the snpfile derived from GWAS summary statistics,
 ### [Configuration file](https://github.com/cgrace1978/manhplot/wiki/Configuration)
 
 To define the legend and type of heatmap cells.
