@@ -4,18 +4,18 @@ Manhattan++ provides different ways in which individual cells can be labelled wi
 2. Reporting lead variants [gene name](#Genes)
 3. Reporting lead variants [rsids](#RSIDs)
 
-### Report
-Labels cells with config file, **report** field set to TRUE, enabled by default - (**_showgenes_** = FALSE)
+### Default Output
+Labels cells with config file, **report** field set to TRUE, enabled by default
 ```
 manhplusplot(infile = infile,outfile = "test", configfile = configfile, 
-             snpfile = snpfile, showgenes = FALSE)
+             snpfile = snpfile)
 ```
 ![report labels](https://github.com/cgrace1978/manhplot/blob/master/images/reportbub.png)
 [Link to PDF file](https://www.well.ox.ac.uk/~cgrace/manhplot/reportbub.pdf "Project Presentation PDF")
 
 [Back to top](#TOP)
 ### Genes
-Labels known reported peak SNPs (novel set to FALSE) from the snplist file with the corresponding gene name, enabled with _**showgenes**_ flag set to TRUE. This overrides reporting of individual cells specified in the config file.
+The gene names of known reported peak SNPs (novel set to FALSE) from the snplist file displayed on plot, enabled with _**showgenes**_ flag set to TRUE. This overrides reporting of individual cells specified in the config file. Novel variants are displayed in the table.
 ```
 manhplusplot(infile = infile,outfile = "test", configfile = configfile, 
              snpfile = snpfile, showgenes = TRUE)
@@ -25,7 +25,7 @@ manhplusplot(infile = infile,outfile = "test", configfile = configfile,
 
 [Back to top](#TOP)
 ### RSIDs
-Labels known reported peak SNPs (novel set to FALSE) from the snplist file with the corresponding rsID, enabled with _**showgenes**_ flag set to TRUE and _**showrsids**_ set to TRUE. This overrides reporting of individual cells specified in the config file.
+The SNP IDs of known reported peak SNPs (novel set to FALSE) from the snplist file displayed on plot, enabled with _**showgenes**_ flag set to TRUE and _**showrsids**_ set to TRUE. This overrides reporting of individual cells specified in the config file. Novel variants are displayed in the table.
 ```
 manhplusplot(infile = infile,outfile = "test", configfile = configfile, 
              snpfile = snpfile, showgenes = TRUE, showrsids = TRUE)
