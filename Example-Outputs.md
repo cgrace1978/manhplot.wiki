@@ -1,10 +1,10 @@
 Manhattan++ provides different ways in which individual cells can be labelled with information.
 ### Types of reporting
-1. Configuration file, [report flag](#Report)
-2. Reporting lead variants [gene name](#Genes)
-3. Reporting lead variants [rsids](#RSIDs)
+1. [Default Output](#Default) (Reports configuration data)
+2. Reporting known lead variants [gene name](#Genes)
+3. Reporting known lead variants [rsids](#RSIDs)
 
-### Default Output
+### Default
 Labels cells with config file, **report** field set to TRUE, enabled by default
 ```
 manhplusplot(infile = infile,outfile = "test", configfile = configfile, 
