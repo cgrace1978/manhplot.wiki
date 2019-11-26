@@ -92,7 +92,7 @@ To define the legend and type of heatmap cells.
 2. **max.count** - Upper bounds of number of variants in this cell.
 3. **maf** - Should variants with minor allele frequencies below the threshold be detected by this cell?
 4. **conseq** - Should any HIGH consequence variant be detected?
-5. **col** - The colour of the heatmap cells
+5. **col** - The colour of the heatmap cells must be in grDevices::colors()
 6. **idx** - Index for labeling on the heatmap
 7. **type** - The type of cell: val or oddchr / evenchr
 8. **report** - Should these cells be reported on the heatmap with bubble label?
