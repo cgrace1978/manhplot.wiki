@@ -117,3 +117,13 @@ min.count   max.count   maf     conseq    col         idx     type    report
 
 Also see the example file (config.txt) for more information.
 
+### Citation
+To use Manhattan++ please cite the following paper:
+
+Grace *et al*
+
+Manhattan++: displaying genome-wide association summary statistics with multiple annotation layers
+
+BMC Bioinformatics 2019; 20(1):610
+
+PubMed: [31775616](https://www.ncbi.nlm.nih.gov/pubmed/31775616)
